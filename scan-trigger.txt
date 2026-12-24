@@ -1,0 +1,3 @@
+Scan trigger: 2026-12-24
+
+This harmless file creates a merge event to request an automatic IaC security scan.
